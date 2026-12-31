@@ -887,7 +887,7 @@ Responde ÚNICAMENTE con un objeto JSON con estas claves exactas en español:
                 showToast("Producto identificado correctamente", "success");
             } catch (error) {
                 console.error("Error IA:", error);
-                showToast("No se pudo identificar automáticamente. Completa los datos manualmente.", "error");
+                showToast("Error IA: " + error.message, "error");
                 document.getElementById('scanner-result-form').classList.remove('hidden');
             } finally {
                 document.getElementById('scanner-loading').classList.add('hidden');
