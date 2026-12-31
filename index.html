@@ -847,7 +847,7 @@ if (!apiKey || apiKey.trim().length < 10) {
     throw new Error("No se ingresó una API Key válida");
   }
 }
-                const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${apiKey}`;
+                const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${apiKey}`;
 
                 const prompt = `Eres un asistente experto en gestión de inventario industrial y comercial para la empresa ${window.appSettings.companyName}.
 Analiza la imagen y determina exactamente qué producto, herramienta, repuesto o artículo es.
